@@ -24,7 +24,7 @@ def test_connection():
         print("Table Status:", employee_table.table_status)
 
     except Exception as error:
-        print("DynamoDB connection failed!")
+        print("DynamoDB connection failed, try again!")
         print("Error:", error)
 
 

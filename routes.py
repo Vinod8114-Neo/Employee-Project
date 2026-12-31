@@ -22,7 +22,7 @@ def create_employee(employee: EmployeeCreate):
         employee_table.put_item(Item=employee_data)
 
         return {
-            "message": "Employee got created successfully",
+            "message": "Employee has been created successfully",
             "employee": employee_data
         }
 

@@ -11,7 +11,7 @@ app = FastAPI(
 @app.get("/")
 def home():
     return {
-        "message": "Welcome to Employee Management API",
+        "message": "Welcome to Employee Management API Project",
         "status": "Application running successfully"
     }
 
